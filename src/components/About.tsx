@@ -5,6 +5,7 @@
 
 import React from 'react';
 import { motion } from 'motion/react';
+import profileImg from '../assets/portfolio img 3.jpg';
 
 const About: React.FC = () => {
   return (
@@ -48,7 +49,7 @@ const About: React.FC = () => {
         <div className="lg:w-1/2 relative group">
           <div className="relative z-10 rounded-2xl overflow-hidden aspect-square border border-white/10 group-hover:border-brand-red/30 transition-all duration-500">
             <img
-              src="src/assets/portfolio img 3.jpg"
+              src={profileImg}
               alt="Sathish M"
               className="w-full h-full object-cover transition-all duration-700 hover:scale-105"
               referrerPolicy="no-referrer"
