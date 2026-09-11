@@ -12,7 +12,7 @@ const Hero: React.FC = () => {
 
   useEffect(() => {
     const typed = new Typed(el.current, {
-      strings: ['Frontend Developer', 'AI Website Creator', 'Problem Solver', 'B.Sc CS Student'],
+      strings: ['Frontend Developer', 'AI Website Creator', 'React Developer', 'B.Sc CS Graduate'],
       typeSpeed: 50,
       backSpeed: 30,
       loop: true,
